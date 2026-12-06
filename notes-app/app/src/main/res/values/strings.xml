@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Note</string>
+    <string name="my_notes">Notele mele</string>
+    <string name="add_note">Adaugă notă</string>
+    <string name="new_note">Notă nouă</string>
+    <string name="edit_note">Editează nota</string>
+    <string name="untitled">Fără titlu</string>
+    <string name="title_hint">Titlu</string>
+    <string name="content_hint">Scrie nota aici…</string>
+    <string name="save">Salvează</string>
+    <string name="delete_note">Șterge nota</string>
+    <string name="delete_confirm">Sigur ștergi această notă?</string>
+    <string name="delete">Șterge</string>
+    <string name="cancel">Anulează</string>
+</resources>
